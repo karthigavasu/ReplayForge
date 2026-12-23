@@ -62,3 +62,7 @@ The sample replay steps, diagnosis, code comparison, test states and verificatio
 ## Database foundation
 
 Authenticated workspace storage, migrations, RLS and Supabase setup instructions are documented in [`supabase/README.md`](supabase/README.md). The migration creates the database schema and private evidence bucket; no sample investigation rows are seeded.
+
+## Competition evidence
+
+The current implementation, verification boundaries, product assets and remaining deployment requirements are documented in the [ReplayForge competition evidence pack](docs/evidence-pack/README.md). Live Supabase and Edge Function status must be verified independently before describing browser investigations as operational.
